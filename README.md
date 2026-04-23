@@ -15,11 +15,11 @@ This project aims to model how diabetes progresses over time based on various me
 
 The workflow includes:
 
-- Data loading and preprocessing  
-- Exploratory Data Analysis (EDA)  
-- ANN model design and training  
-- Model evaluation  
-- Performance improvement through tuning  
+* Data loading and preprocessing
+* Exploratory Data Analysis (EDA)
+* ANN model design and training
+* Model evaluation
+* Performance improvement through tuning
 
 The model helps in understanding how different features impact diabetes progression.
 
@@ -29,11 +29,11 @@ The model helps in understanding how different features impact diabetes progress
 
 The key objectives of this project are:
 
-🔹 Predict diabetes progression using ANN  
-🔹 Understand relationships between medical features and target  
-🔹 Apply preprocessing techniques for better model performance  
-🔹 Evaluate regression performance metrics  
-🔹 Improve model using hyperparameter tuning  
+🔹 Predict diabetes progression using ANN
+🔹 Understand relationships between medical features and target
+🔹 Apply preprocessing techniques for better model performance
+🔹 Evaluate regression performance metrics
+🔹 Improve model using hyperparameter tuning
 
 ---
 
@@ -43,12 +43,12 @@ The dataset used is the **Diabetes dataset from Scikit-learn**.
 
 ### Dataset Details
 
-| Feature | Description |
-|--------|------------|
-| Samples | 442 |
-| Features | 10 |
-| Target | Disease progression measure |
-| Feature Type | Numerical |
+| Feature      | Description                 |
+| ------------ | --------------------------- |
+| Samples      | 442                         |
+| Features     | 10                          |
+| Target       | Disease progression measure |
+| Feature Type | Numerical                   |
 
 ---
 
@@ -57,13 +57,16 @@ The dataset used is the **Diabetes dataset from Scikit-learn**.
 The following preprocessing steps were applied:
 
 ### ✔ Handling Missing Values
-- Dataset checked for missing values (none present)
+
+* Dataset checked for missing values (none present)
 
 ### ✔ Normalization
-- Features scaled using StandardScaler / normalization techniques
+
+* Features scaled using StandardScaler / normalization techniques
 
 ### ✔ Train-Test Split
-- Dataset split into training and testing sets (e.g., 80:20)
+
+* Dataset split into training and testing sets (e.g., 80:20)
 
 ---
 
@@ -71,15 +74,15 @@ The following preprocessing steps were applied:
 
 EDA was performed to understand the dataset:
 
-- Distribution of features  
-- Correlation analysis  
-- Feature vs target relationship visualization  
+* Distribution of features
+* Correlation analysis
+* Feature vs target relationship visualization
 
 ### Techniques Used:
 
-✔ Histograms  
-✔ Scatter plots  
-✔ Heatmaps  
+✔ Histograms
+✔ Scatter plots
+✔ Heatmaps
 
 ---
 
@@ -89,15 +92,15 @@ A simple Artificial Neural Network was designed with:
 
 ### Architecture:
 
-- Input Layer (10 features)  
-- Hidden Layer(s) with activation function (ReLU)  
-- Output Layer (Linear activation for regression)  
+* Input Layer (10 features)
+* Hidden Layer(s) with ReLU activation
+* Output Layer (Linear activation for regression)
 
 ### Components Used:
 
-✔ Dense Layers  
-✔ Activation Functions  
-✔ Loss Function  
+✔ Dense Layers
+✔ Activation Functions
+✔ Loss Function
 
 ---
 
@@ -107,10 +110,10 @@ The model was trained using the training dataset.
 
 ### Training Configuration:
 
-- Loss Function: Mean Squared Error (MSE)  
-- Optimizer: Adam  
-- Epochs: 50–100  
-- Batch Size: 16 / 32  
+* Loss Function: Mean Squared Error (MSE)
+* Optimizer: Adam
+* Epochs: 50–100
+* Batch Size: 16 / 32
 
 ---
 
@@ -120,21 +123,18 @@ The model performance was evaluated on test data.
 
 ### Metrics Used:
 
-- Mean Squared Error (MSE)  
-- R² Score  
-
-These metrics help measure prediction accuracy.
+* Mean Squared Error (MSE)
+* R² Score
 
 ---
 
 # 🚀 Model Improvement
 
 To enhance performance, the following experiments were conducted:
-
-✔ Changing number of hidden layers  
-✔ Tuning number of neurons  
-✔ Trying different activation functions  
-✔ Adjusting learning rate and epochs  
+✔ Changing number of hidden layers
+✔ Tuning number of neurons
+✔ Trying different activation functions
+✔ Adjusting learning rate and epochs
 
 Performance improvements were recorded and compared.
 
@@ -142,15 +142,60 @@ Performance improvements were recorded and compared.
 
 # 🛠 Tech Stack
 
-| Tool | Purpose |
-|----|----|
-| Python | Programming |
-| TensorFlow / Keras | Deep Learning |
-| NumPy | Numerical operations |
-| Pandas | Data handling |
-| Matplotlib / Seaborn | Visualization |
-| Scikit-learn | Dataset & preprocessing |
+| Tool                 | Purpose                 |
+| -------------------- | ----------------------- |
+| Python               | Programming             |
+| TensorFlow / Keras   | Deep Learning           |
+| NumPy                | Numerical operations    |
+| Pandas               | Data handling           |
+| Matplotlib / Seaborn | Visualization           |
+| Scikit-learn         | Dataset & preprocessing |
 
 ---
 
 # 📁 Repository Structure
+
+```
+diabetes-ann-project/
+
+│
+├── Deep_Learning_Module_End.ipynb
+├── README.md
+└── Assignment_Document.pdf
+```
+
+---
+
+# 🚀 How to Run the Project
+
+### 1️⃣ Install Dependencies
+
+```bash
+pip install tensorflow numpy pandas matplotlib seaborn scikit-learn
+```
+
+### 2️⃣ Run the Notebook
+
+* Load dataset
+* Preprocess data
+* Perform EDA
+* Build ANN model
+* Train model
+* Evaluate performance
+
+---
+
+# 🧠 Key Learning Outcomes
+
+✔ Understanding ANN for regression problems
+✔ Data preprocessing and normalization
+✔ Model training and evaluation
+✔ Hyperparameter tuning
+✔ Interpreting model performance
+
+---
+
+# 📌 Academic Submission
+
+This project was developed as part of a **Deep Learning Module End Assignment**.
+It demonstrates the implementation of an **Artificial Neural Network (ANN)** to predict **diabetes progression** using real-world medical data.
